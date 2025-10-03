@@ -5,19 +5,16 @@ body {
   padding: 0;
   color: #333;
 }
-
 header {
   text-align: center;
   background: #2e8b57;
   color: white;
   padding: 20px;
 }
-
 h1 {
   margin: 0;
   font-size: 2rem;
 }
-
 main {
   max-width: 800px;
   margin: 30px auto;
@@ -26,17 +23,14 @@ main {
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
 }
-
 section {
   margin-bottom: 30px;
 }
-
 .task-input form {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
 }
-
 .task-input input,
 .task-input select,
 .task-input button {
@@ -45,7 +39,6 @@ section {
   border: 1px solid #ccc;
   border-radius: 6px;
 }
-
 .task-input button {
   background: #2e8b57;
   color: white;
@@ -53,16 +46,13 @@ section {
   cursor: pointer;
   transition: 0.2s;
 }
-
 .task-input button:hover {
   background: #256b45;
 }
-
 .task-list ul {
   list-style: none;
   padding: 0;
 }
-
 .task-item {
   background: #f9f9f9;
   padding: 10px 15px;
@@ -73,12 +63,10 @@ section {
   margin-bottom: 10px;
   border-left: 5px solid #2e8b57;
 }
-
 .task-item.completed {
   opacity: 0.7;
   text-decoration: line-through;
 }
-
 .task-actions button {
   background: transparent;
   border: none;
@@ -86,7 +74,6 @@ section {
   font-size: 1.2rem;
   color: #2e8b57;
 }
-
 .progress-bar {
   width: 100%;
   background: #ddd;
@@ -94,14 +81,12 @@ section {
   overflow: hidden;
   height: 20px;
 }
-
 .progress-fill {
   height: 20px;
   width: 0;
   background: #2e8b57;
   transition: width 0.4s ease-in-out;
 }
-
 footer {
   text-align: center;
   padding: 10px;
@@ -109,7 +94,6 @@ footer {
   color: #444;
   margin-top: 20px;
 }
-
 @media (max-width: 600px) {
   .task-input form {
     flex-direction: column;
