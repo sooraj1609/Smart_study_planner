@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>📘 Smart Study Planner</h1>
+    <p>Organize your study goals, track progress, and stay productive!</p>
+  </header>
+
+  <main>
+    <section class="task-input">
+      <h2>Add Study Task</h2>
+      <form id="taskForm">
+        <input type="text" id="taskTitle" placeholder="Enter subject/topic" required>
+        <input type="date" id="taskDate" required>
+        <select id="taskPriority">
+          <option value="High">High Priority</option>
+          <option value="Medium">Medium Priority</option>
+          <option value="Low">Low Priority</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section class="task-list">
+      <h2>Your Study Tasks</h2>
+      <ul id="taskContainer"></ul>
+    </section>
+
+    <section class="progress-section">
+      <h2>📈 Progress Tracker</h2>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p id="progressText">0% completed</p>
+    </section>
+
+    <section class="reminders">
+      <h2>⏰ Upcoming Reminders</h2>
+      <ul id="reminderList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with 💚 using HTML, CSS, and JavaScript (Local Storage)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
